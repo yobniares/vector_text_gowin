@@ -1,0 +1,6 @@
+
+
+
+IO_LOC "clk" 106;
+
+IO_LOC "rst_n" 99;     //key1
